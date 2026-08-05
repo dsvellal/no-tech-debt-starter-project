@@ -1,0 +1,24 @@
+Here are the checks I want on my code, can you, based on the content of these two videos, suggest, what are the other checks that need to be added/modified/removed to make sure that my AI agents are writing great code that can be maintained by humans and primarily by AI agents.
+
+- Duplication check: 0 duplication at 100 tokens, on all types of files including tests, documents etc.
+- Cyclomatic complexity check: Any method with a CC > 5 fails.
+- No of arguments check: Any method with > 6 arguments fails.
+- No. of lines of code in a method: Any method with > 85 lines of code fails.
+- No. of lines in a file: Any file (code file, not documents/configuration) with > 400 lines of code fails the check.
+- Documentation check: All methods, all files, all configs, have to be documented, internal logic where critical, has to be documented inline as code comments or configuration comments.
+- Dead code: Zero dead code.
+- Dependency: No cyclic dependency.
+- Dependency: Audit dependencies for usage of any license type that does not allow me to sell my product commercially without license/agreement (Eg: GNU license is bad).
+- Dependency: No security vulnerabilities (CVEs) in any of the versions of the libraries used.
+- Security: No secrets get leaked.
+- Security: Library modules audit should yield no deprecated packages being used.
+- Security: Dependabot check is mandatory
+- CI: CodeScene check is mandatory
+- CI: SonarQube check is mandatory
+- Linting: All files of all types have to be linted.
+- Markdown: Spelling checks is mandatory with no spelling mistakes.
+- Markdown: Markdown link check is mandatory with no broken links
+- Unit test should cover: Line: 100, branch: 100, function: 100, Class: 100
+- Integration tests: Coverage > 95%
+- Mutation testing: > 0 mutants escape.
+- Making sure every files has the right copyright text, and the year of copyright.
